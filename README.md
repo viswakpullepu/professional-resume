@@ -1,101 +1,48 @@
-# PROFESSIONAL RESUME
+# Vishwak Pullepu — Technical Resume
 
-## JOHN ANDERSON
-Phone: (555) 123-4567 | Email: john.anderson@email.com | Location: New York, NY
-LinkedIn: linkedin.com/in/johnanderson | GitHub: github.com/johnanderson
-
----
-
-## PROFESSIONAL SUMMARY
-
-Results-driven Software Engineer with 5+ years of experience in full-stack development, cloud technologies, and agile methodologies. Proven track record of designing and implementing scalable applications that improve business efficiency by 30%. Strong expertise in Java, Python, and cloud platforms with a passion for clean code and continuous learning.
+**Cybersecurity & AI Systems Engineer | B.Tech CSE (Cybersecurity), CVR College of Engineering**  
+Hyderabad, Telangana, India · [viswakpullepu1@gmail.com](mailto:viswakpullepu1@gmail.com) · [vishwak.tech](https://www.vishwak.tech)  
+[GitHub: github.com/viswakpullepu](https://github.com/viswakpullepu) · [LinkedIn: linkedin.com/in/vishwakpullepu](https://www.linkedin.com/in/vishwakpullepu)
 
 ---
 
-## CORE COMPETENCIES
+## Summary
 
-- **Programming Languages:** Java, Python, JavaScript, TypeScript, SQL
-- **Web Frameworks:** Spring Boot, React, Angular, Node.js
-- **Cloud & DevOps:** AWS (EC2, S3, Lambda), Docker, Kubernetes, CI/CD pipelines
-- **Databases:** PostgreSQL, MongoDB, Redis, MySQL
-- **Tools & Technologies:** Git, Jira, Jenkins, Gitlab, Apache Kafka
-- **Methodologies:** Agile/Scrum, Test-Driven Development (TDD), Microservices Architecture
+Computer Science & Engineering (Cybersecurity) undergraduate at CVR College of Engineering (2025–2029) focused on defensive security automation, multi-agent LLM orchestration, zero-telemetry WebAssembly utilities, hardware-in-the-loop ESP32 robotics, and full-stack web engineering.
 
 ---
 
-## PROFESSIONAL EXPERIENCE
+## Education
 
-### Senior Software Engineer
-**Tech Solutions Inc.** | New York, NY | Jan 2022 - Present
-
-- Led the design and development of microservices architecture serving 2M+ daily users
-- Reduced API response time by 40% through optimization and caching strategies
-- Mentored 3 junior developers, conducting code reviews and technical training
-- Implemented automated testing pipeline, increasing code coverage from 65% to 92%
-- Technologies: Java, Spring Boot, AWS, Docker, Kubernetes
-
-### Software Developer
-**Digital Innovations Corp.** | New York, NY | Jun 2019 - Dec 2021
-
-- Developed and maintained 10+ full-stack applications serving enterprise clients
-- Designed RESTful APIs handling 50K requests/minute with 99.9% uptime
-- Collaborated with product team to translate requirements into technical solutions
-- Implemented CI/CD pipelines reducing deployment time by 60%
-- Technologies: Python, JavaScript, React, PostgreSQL, Docker
-
-### Junior Developer
-**StartupXYZ** | New York, NY | Jul 2018 - May 2019
-
-- Built responsive web applications using React and modern JavaScript frameworks
-- Fixed critical bugs and improved application performance by 25%
-- Participated in daily standups and sprint planning meetings
-- Technologies: JavaScript, React, Node.js, MongoDB
+- **B.Tech in Computer Science & Engineering (Cybersecurity)** — *CVR College of Engineering, Hyderabad* (2025 – 2029)
+- **Intermediate (MPC)** — *Sri Chaitanya Junior College* (2023 – 2025)
 
 ---
 
-## EDUCATION
+## Key Honors & Achievements
 
-### Bachelor of Science in Computer Science
-**State University** | Graduated: May 2018
-- GPA: 3.8/4.0
-- Relevant Coursework: Data Structures, Database Systems, Software Engineering, Web Development
-
----
-
-## CERTIFICATIONS & AWARDS
-
-- AWS Certified Solutions Architect Associate (2021)
-- Oracle Certified Associate Java Programmer (2020)
-- "Employee of the Year" Award - Tech Solutions Inc. (2023)
-- "Innovation Award" for microservices implementation (2022)
+- **SIH Internal Hackathon Winner (2026)** — Built *ThreatLens*, a real-time MIME header forensics, SPF/DKIM/DMARC verifier, and MITRE ATT&CK triage platform in a 5-hour sprint at CVR College of Engineering.
+- **Rank #1 — CSES NITW Technozion '26 Arcade RL Hackathon** — Engineered *ShinForTheWin*, an MLP Deep Q-Network with exact Bayesian shell-counting (+0.3500 avg points, 42.50% win rate across 120 tournament permutations; 87.0% 1v1 win rate vs `random_bot`).
+- **IEEE Hyderabad Section Student Congress (SSC 2025)** — Delegate, IEEE CVR Student Branch.
+- **CryptoKnights Cybersecurity Club** — Technical contributor building deception & network defense labs.
 
 ---
 
-## PROJECTS
+## Selected Projects & Live Deployments
 
-### Real-time Analytics Dashboard
-- Built a full-stack analytics platform processing 1TB+ of daily data
-- Frontend: React with D3.js for data visualization
-- Backend: Java Spring Boot with Apache Kafka for real-time data streaming
-- Improved decision-making speed by 50% for enterprise clients
-
-### E-commerce Platform
-- Designed and implemented scalable e-commerce platform for 100K+ products
-- Technologies: Node.js, React, PostgreSQL, AWS
-- Achieved 99.99% uptime during Black Friday sales
-- Generated $2M+ in annual revenue
+- **3D Architectural Portfolio Residence** — Next.js 16 + Three.js / React Three Fiber interactive gallery ([Live](https://vishwaknaidu.vercel.app) · [GitHub](https://github.com/viswakpullepu/Vishwak-Naidu-3D-Portfolio))
+- **ThreatLens AI Radar** — Email telemetry & MITRE ATT&CK SOC triage ([Live](https://threatlens-sage.vercel.app) · [GitHub](https://github.com/viswakpullepu/threatlens))
+- **MailJury** — Adversarial multi-agent email courtroom & 3D origin radar ([Live](https://wise-bell.vercel.app) · [GitHub](https://github.com/viswakpullepu/mailjury))
+- **Sudarshan AI** — Sovereign cryptocurrency attribution & tracking ([Live](https://sudarshan-ai-one.vercel.app) · [GitHub](https://github.com/viswakpullepu/sudarshan-ai))
+- **FileVerze** — 100% client-side WebAssembly file toolkit ([Live](https://fileverze.vercel.app) · [GitHub](https://github.com/viswakpullepu/fileverse-vibrant-sunset))
+- **Canarytoken Pipeline** — Decoy credential & lateral movement detector ([Live](https://vwww-instagram-puce.vercel.app) · [GitHub](https://github.com/viswakpullepu/Canarytoken))
+- **ESP32 iPhone Agent** — Physical USB HID hands & AirPlay vision loop ([GitHub](https://github.com/viswakpullepu/esp32-iphone-agent))
 
 ---
 
-## LANGUAGES
+## Core Technical Stack
 
-- English (Fluent)
-- Spanish (Intermediate)
-
----
-
-## ADDITIONAL INFORMATION
-
-- Active contributor to open-source projects on GitHub
-- Regular speaker at tech meetups on cloud architecture and microservices
+- **Security & Networking:** Wireshark, TCP/IP, 802.1Q VLANs, SPF/DKIM/DMARC, Canarytokens, Qualys VMDR & CSAM, Palo Alto Networks Foundation, APIsec
+- **AI & Reinforcement Learning:** Python, PyTorch, DQN, Multi-Agent Systems, Prompt Engineering, Model Context Protocol (MCP)
+- **Web & Systems:** TypeScript, JavaScript, Next.js, React, Three.js, Node.js, FastAPI, Docker, Linux, Git, Vercel, Supabase
 - Completed coursework in Advanced System Design and Distributed Systems
